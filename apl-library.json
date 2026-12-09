@@ -1,20 +1,20 @@
 {
-  "name": "google_auth_oauthlib",
-  "package": "google-auth-oauthlib",
-  "version": "1.0.0",
-  "title": "مكتبة google_auth_oauthlib — مكتبة google_auth_oauthlib للغة APL للغة APL",
-  "description": "مكتبة google_auth_oauthlib للغة APL. كلمات عربية للغة APL تلف حزمة google_auth_oauthlib.",
-  "entry": "google_auth_oauthlib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "google-auth-oauthlib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "google_auth_oauthlib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-google_auth_oauthlib"
+ "name": "google_auth_oauthlib",
+ "package": "google-auth-oauthlib",
+ "version": "1.0.0",
+ "title": "مكتبة google_auth_oauthlib للغة APL",
+ "description": "مكتبة google_auth_oauthlib للغة APL. كلمات عربية للغة APL تلف حزمة google_auth_oauthlib.",
+ "entry": "google_auth_oauthlib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "google-auth-oauthlib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "google_auth_oauthlib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-google_auth_oauthlib"
 }
